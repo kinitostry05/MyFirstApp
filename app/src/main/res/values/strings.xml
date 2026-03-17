@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">MyFirstApp</string>
-    <string name="main_text">Мое первое приложение</string>
-    <string name="student_info">Студент: Проскурин\nГруппа: 3.2ИСиП-1</string>
+    <string name="main_text">My First App</string>
+    <string name="student_info">Student: Proskurin\\Group: 3.2ISIP-1</string>
 </resources>
 
 
