@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">"МоеПервоеПриложение  "</string>
+    <string name="main_text">Мое первое приложение</string>
+    <string name="student_info">Студент: Проскурин Группа: 3.2ИСиП-1</string>
+    <string name="avatar_description">Аватар</string>
+    <string name="menu_description">Меню</string>
+    <string name="like_description">Нравится</string>
+    <string name="share_description">Поделиться</string>
+    <string name="views_description">Просмотры</string>
+</resources>
